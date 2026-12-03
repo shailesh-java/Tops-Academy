@@ -1,0 +1,35 @@
+TiffinTap
+
+Tiffin team tasks
+Developer: Build a page where customers choose a tiffin meal from the daily menu.
+Developer: Connect the booking form to save the selected delivery slot.
+Tester: Check that customers cannot book a sold-out lunch box.
+Tester: Verify that the app shows the correct address on each order.
+Designer: Sketch a simple screen for viewing weekly tiffin plans.
+Designer: Choose clear colours and icons for breakfast, lunch, and dinner.
+Data Analyst: Compare orders to find which tiffin dishes are most popular.
+Data Analyst: Track which delivery slots receive the most bookings.
+AI Engineer: Recommend a tiffin meal based on a customer's past choices.
+AI Engineer: Predict how many extra lunch boxes may be needed on Sunday.
+
+Emerging jobs
+AI / Machine Learning Engineer – builds systems that learn from data.
+Data Engineer – prepares and manages data for apps and analytics.
+Cybersecurity Analyst – protects systems and customer information.
+Cloud Engineer – builds and manages services on cloud platforms.
+DevOps Engineer – automates software testing, delivery, and deployment.
+
+Sixth team member
+Cybersecurity Analyst: Review the tiffin app login and payment flow for security risks.
+
+Company comparison
+Factor                  | Zoho (product company)       | TCS (service company)          | Your tiffin app
+------------------------|------------------------------|--------------------------------|------------------------------
+Who pays them           | Customers buying Zoho tools  | Client companies               | People ordering tiffins
+What they sell or deliver| Software products            | IT services and project work   | Tiffin booking and delivery
+A typical work item     | Improve an email feature     | Build a client's business app  | Add a Sunday special menu
+
+Team tools
+GitHub: Commit the Sunday special menu code.
+Slack: Discuss the Sunday special menu with the team.
+Jira: Track the Sunday special menu task.

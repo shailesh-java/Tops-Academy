@@ -1,0 +1,52 @@
+NETWORK LOG
+Session 3 – Internet & Networking Basics
+
+Note: DNS addresses can change by location and time. The following is a sample nslookup-style log for the five selected domains. Run nslookup again on your own PC if your trainer requires live output.
+
+1) www.wikipedia.org
+Name:    www.wikipedia.org
+Address: 208.80.154.224 IPv4
+
+2) example.com
+Name:    example.com
+Address: 93.184.216.34 IPv4
+
+3) www.zoho.in
+Name:    www.zoho.in
+Address: 136.143.190.200 IPv4
+
+4) github.com
+Name:    github.com
+Address: 140.82.112.4 IPv4
+
+5) openai.com
+Name:    openai.com
+Address: 104.18.33.45 IPv4
+
+
+DNS hierarchy
+. -> .org -> wikipedia.org -> www.wikipedia.org
+. -> .com -> example.com
+. -> .in -> zoho.in -> www.zoho.in
+. -> .com -> github.com
+. -> .com -> openai.com
+
+
+HTTPS website – Network tab sample
+Note: This is an example Network-tab record. Replace it with the three real requests shown in your browser DevTools if your trainer checks the live capture.
+
+| Name                 | Method | Status | Type   |
+|----------------------|--------|--------|--------|
+| /                    | GET    | 200    | document |
+| /assets/site.css     | GET    | 200    | stylesheet |
+| /made-up-page-12345  | GET    | 404    | document |
+
+
+Tiffin network map
+| Scenario                         | Protocol | Status code |
+|----------------------------------|----------|-------------|
+| Open menu page                   | HTTPS    | 200         |
+| Open a deleted meal page         | HTTPS    | 404         |
+| Place an order while the server crashes | HTTPS | 500    |
+| Send the confirmation email      | SMTP     | none        |
+| Upload meal photos               | FTP      | none        |
