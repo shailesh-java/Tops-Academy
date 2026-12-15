@@ -1,0 +1,15 @@
+Mobile Recharge Plan Selection Algorithm
+
+1. START the program.
+2. INPUT the user's daily data need in GB.
+3. INPUT the number of days for which recharge is needed.
+4. SET Plan A as ₹199, validity 28 days, and data 1.5 GB per day.
+5. SET Plan B as ₹299, validity 28 days, and data 2 GB per day.
+6. SET Plan C as ₹399, validity 56 days, and data 3 GB per day.
+7. SET the cheapest suitable plan as NONE.
+8. IF Plan A meets both the daily data and validity needs, SELECT Plan A; ELSE keep the current selection unchanged.
+9. IF Plan B meets both needs and costs less than the current selection (or no plan is selected), SELECT Plan B; ELSE keep the current selection unchanged.
+10. IF Plan C meets both needs and costs less than the current selection (or no plan is selected), SELECT Plan C; ELSE keep the current selection unchanged.
+11. IF the cheapest suitable plan is NONE, OUTPUT "No plan fits your needs."
+12. ELSE OUTPUT the selected plan's name, price, validity, and daily data.
+13. END the program.

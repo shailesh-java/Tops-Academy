@@ -1,0 +1,41 @@
+Execution Trace – Recharge Plan Selection
+
+Plan details:
+- Plan A: ₹199, 28 days, 1.5 GB/day
+- Plan B: ₹299, 28 days, 2 GB/day
+- Plan C: ₹399, 56 days, 3 GB/day
+
+CASE 1: Daily data need = 1.5 GB, days needed = 28
+
+1. Start
+2. Enter daily data need (GB) and days needed
+3. Set Plan A: ₹199, 28 days, 1.5 GB/day
+4. Set Plan B: ₹299, 28 days, 2 GB/day
+5. Set Plan C: ₹399, 56 days, 3 GB/day
+6. Set cheapest suitable plan to NONE
+7. Does Plan A meet data and validity needs? — Yes
+8. Select Plan A if suitable
+9. Does Plan B meet needs and cost less? — No
+10. Does Plan C meet needs and cost less? — No
+11. Is a suitable plan found? — Yes
+12. Display selected plan details
+13. End
+
+Result: Plan A is selected because it is the cheapest plan that meets the requirements.
+
+CASE 2: Daily data need = 10 GB, days needed = 28
+
+1. Start
+2. Enter daily data need (GB) and days needed
+3. Set Plan A: ₹199, 28 days, 1.5 GB/day
+4. Set Plan B: ₹299, 28 days, 2 GB/day
+5. Set Plan C: ₹399, 56 days, 3 GB/day
+6. Set cheapest suitable plan to NONE
+7. Does Plan A meet data and validity needs? — No
+8. Does Plan B meet needs and cost less? — No
+9. Does Plan C meet needs and cost less? — No
+10. Is a suitable plan found? — No
+11. Display "No plan fits your needs."
+12. End
+
+Result: No plan fits because none of the plans provides 10 GB per day.
