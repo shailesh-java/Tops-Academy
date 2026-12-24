@@ -1,8 +1,0 @@
-101 Ocean_Notes - 0 0 0
-102 Java_Basics Karan 17 10 2026
-103 C_Programming - 0 0 0
-104 Web_Development - 0 0 0
-105 Database_Design - 0 0 0
-106 Python_Guide - 0 0 0
-107 Spring_Boot - 0 0 0
-108 Computer_Networks - 0 0 0
