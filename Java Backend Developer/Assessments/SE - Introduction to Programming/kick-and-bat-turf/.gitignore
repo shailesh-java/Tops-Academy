@@ -1,0 +1,10 @@
+# Compiled C program
+program/turf
+program/turf.exe
+*.o
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,33 @@
+:root {
+  --turf-green: #176b45;
+  --deep-green: #104b32;
+  --warm-yellow: #ffc928;
+}
+html { scroll-behavior: smooth; }
+body { font-family: Arial, Helvetica, sans-serif; color: #202b26; }
+.brand-amp { color: var(--warm-yellow); }
+.hero {
+  color: #fff;
+  background: linear-gradient(90deg, rgba(5, 35, 24, .92), rgba(5, 35, 24, .48)),
+    url("https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1800&q=85") center/cover;
+}
+.hero .min-vh-50 { min-height: 480px; }
+.hero h1 span { color: var(--warm-yellow); }
+.eyebrow { color: var(--turf-green); letter-spacing: .12em; font-size: .78rem; font-weight: 700; }
+.hero .eyebrow { color: var(--warm-yellow); }
+.section-heading h2 { color: var(--deep-green); }
+.rate-card { border: 0; border-top: 4px solid var(--turf-green); }
+.rate-card.featured { border-top-color: var(--warm-yellow); }
+.price { color: var(--turf-green); font-size: 2.3rem; font-weight: 800; margin: .75rem 0; }
+.price small { font-size: .9rem; font-weight: 500; color: #6c757d; }
+.timing-table { min-width: 460px; }
+.booking-form { background: #fff; border: 1px solid #e5ece8; }
+.form-control:focus, .form-select:focus { border-color: var(--turf-green); box-shadow: 0 0 0 .2rem rgba(23,107,69,.15); }
+.btn-warning { background: var(--warm-yellow); border-color: var(--warm-yellow); }
+.btn-warning:hover { background: #edb900; border-color: #edb900; }
+.footer { background: #10271e; color: #fff; }
+@media (max-width: 576px) {
+  .hero .min-vh-50 { min-height: 390px; }
+  .hero h1 { font-size: 2.5rem; }
+  .section-heading h2 { font-size: 1.7rem; }
+}

@@ -1,0 +1,15 @@
+KICK & BAT TURF — QUICK START
+
+1. Open this folder in VS Code.
+2. Website: open index.html in your browser.
+3. C program:
+   cd program
+   gcc -Wall -Wextra -std=c11 turf.c -o turf.exe
+   .\turf.exe
+4. Planning PNGs and editable Draw.io files are in planning/.
+
+IMPORTANT:
+- Run the C program from inside the program folder so it can find bookings.txt.
+- Before running assessment tests T1-T10, start with an empty bookings.txt.
+- The website form is a request form only; it does not connect to the C program.
+- Review and understand the code before presenting it as your own work.
